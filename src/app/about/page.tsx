@@ -1,13 +1,15 @@
+// app/about/page.tsx
+
 import Link from "next/link";
 
-export default function Home() {
+export default function About() {
   return (
-    <section className="space-y-4">
-      <h1 className="text-3xl font-extrabold tracking-tight">Hello Next.js + Tailwind 🎯</h1>
-      <p className="text-sm opacity-80">App Router · TypeScript · Tailwind 기본 세팅</p>
-      <Link href="/about" className="inline-block rounded-md px-4 py-2 border">
-        About 보러가기
-      </Link>
-    </section>
+    <main style={{ padding: 24 }}>
+      <h1>About</h1>
+      <p style={{ marginTop: 12 }}>
+        이 프로젝트는 Next.js + TypeScript로 구성되었습니다. 이후 Git으로 버전 관리합니다.
+      </p>
+     <Link href="/">홈으로</Link>
+    </main>
   );
 }
